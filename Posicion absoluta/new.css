@@ -1,0 +1,24 @@
+*{
+    box-sizing: border-box;
+}
+
+.ejemplo{
+    background-color: lightgreen;
+    width: 500px;
+    margin: 90px 0px 0px 90px;
+    padding: 10px 0px 0px 40px;
+    position: relative;
+}
+
+p{
+    border: solid 2px black;
+    width: 250px;
+}
+
+span{
+    background-color: brown;
+    font-size: 20px;
+    position: absolute;
+    right: 0;
+    top: 0;
+}

@@ -1,0 +1,98 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    padding: 0px;
+    margin: 0px;
+    background-color: rgb(39, 38, 35);
+}
+
+.main-box{
+    margin: auto;
+    width: 50%;
+    height: 900px;
+    color: inherit;
+}
+
+header{
+    background-color: rgb(31, 31, 31);
+    border: solid rgb(54, 54, 54) 2px;
+    margin-top: 20px;
+    color: bisque;
+    width: 100%;
+    height: 57px;
+    font-size: 17px;
+    position: relative;
+}
+
+.menuButton{
+    display: none;
+}
+
+.littleScreen{
+    display: none;
+}
+
+.bigScreen{
+    display: block;
+}
+
+li{
+    display: inline-block;
+    margin-left: 20px;
+    text-decoration: none;
+    color: inherit;
+}
+
+.mini-box{
+    width: 45%;
+    display: inline-block;
+    color: bisque;
+    margin-left: 30px;
+}
+body .main-box header .bigScreen a {
+    color: inherit;
+}
+
+@media screen and (max-width: 1300px){
+    .main-box{
+        width: 100%;
+    }
+
+    .bigScreen{
+        display: none;
+    }
+
+    .menuButton{
+        display: block;
+        position: absolute;
+        top: 10px;
+        left: 4%;
+    }
+
+    .littleScreen {
+        display: block;
+        max-height: 0;
+        overflow: hidden;
+        position: absolute;
+        top: 14px;
+        left: 51px;
+        background-color: rgb(92, 80, 80);
+        transition: max-height 0.5s ease-out, opacity 0.2s ease-out; 
+    }
+    
+    .littleScreen.show {
+        max-height: 500px; 
+    }
+    
+    li {
+        display: block;
+        margin: 5px 4px 1px 0px;
+    }
+    
+    body .main-box header .littleScreen a {
+        color: inherit;
+        font-weight: bolder;
+    }
+}

@@ -1,0 +1,47 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(54, 132, 206);
+}
+
+.title{
+    background-color: rgb(58, 82, 126);
+    width: 98%;
+    height: 130px;
+    margin: 30px auto;
+}
+
+.encabezado{
+    background-color: rgb(58, 82, 126);
+    width: 98%;
+    height: 400px;
+    margin: 30px auto;
+}
+
+.content{
+    background-color: rgb(54, 132, 206);
+    width: 98%;
+    height: 400px;
+    margin: 30px auto;
+    position: relative;
+    margin-top: -20px;
+}
+
+.content1{
+    background-color: rgb(58, 82, 126);
+    width: 49%;
+    height: 350px;
+    margin: 30px auto;
+    position: absolute;
+    float: left;
+}
+
+.content2{
+    background-color: rgb(58, 82, 126);
+    width: 49%;
+    height: 350px;
+    margin: 30px auto;
+    float: right;
+}

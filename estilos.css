@@ -1,0 +1,43 @@
+.perga strong{
+    color: yellow;
+}
+
+#contact{
+    color: red;
+}
+
+.iptus1{
+    font-weight: bold;
+}
+
+#mark1{
+    font-size: larger;
+    color: red;
+}
+
+.iptus2{
+    line-height: 3;
+}
+
+#mark2{
+    font-size: 30px;
+    color: purple;
+}
+
+a,
+a:visited{
+    text-decoration: none;
+}
+
+a:hover{
+    text-decoration: underline;
+    color: cyan;
+}
+
+a:active{
+    color: green;
+}
+
+a:focus{
+    background-color: yellow;
+}

@@ -1,0 +1,51 @@
+div{
+    background-color: lightgreen;
+    width: 180px;
+    height: 180px;
+    margin: 100px;
+    float: left;
+}
+
+.box1{
+    border: solid 5px black;
+}
+
+.box2{
+    border: dashed 5px black;
+}
+
+.box4{
+    border: solid 5px black;
+    border-radius: 30px;
+}
+
+.box5{
+    border: solid 5px black;
+    border-radius: 15px 90px;
+}
+
+.box6{
+    border: solid 5px black;
+    border-radius: 50%;
+}
+
+.box7{
+    box-shadow: 5px 5px 10px black;
+}
+
+.box8{
+    box-shadow: 5px 5px 10px 10px black;
+}
+
+.box9{
+    box-shadow: inset 5px 5px 10px 8px black; /*La sombra se renderiza por dentro, 5px en eje X, 5px en eje Y, difuminado de la sombra, y 8px de espaciado*/
+}
+
+.box10{
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.4) /*la sombra tendra un 0.4 de opacidad*/
+}
+
+.box11{
+    box-shadow: 5px 5px 10px black,  /*Tiene dos sombras*/
+               -5px -5px 10px red;
+}

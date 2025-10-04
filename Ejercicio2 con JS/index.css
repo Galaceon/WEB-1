@@ -1,0 +1,120 @@
+*{
+    box-sizing: border-box;
+}
+
+.poppins-regular {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+  
+  .poppins-medium {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+  }
+
+  .poppins-extrabold {
+    font-family: "Poppins", sans-serif;
+    font-weight: 800;
+    font-style: normal;
+  }
+
+body{
+    background-color: rgb(58, 52, 61);
+    color: bisque;
+}
+
+a{
+    color: bisque;
+    transition: 1s color;
+}  
+
+a:hover{
+    color: aqua;
+}
+
+.menu{
+    display: none;
+}
+
+.header{
+    width: 50%;
+    background-color:rgb(41, 46, 46);
+    margin: auto;
+}
+
+.over{                            /*Clase para el primer li*/
+    display: inline-block;
+    margin-right: 20px;
+    text-decoration: underline;
+}
+
+.content1{
+    width: 50%;
+    margin: auto;
+    padding: 0% 2%;
+}
+
+.content2{
+    width: 22%;
+    float: left;
+    margin-right: 3%;
+}
+
+.when{
+    list-style: none;
+    padding: 15px 0px 0px 10px;
+    border-bottom: solid bisque 1px;
+}
+
+.bot{
+    margin: auto;
+    width: 50%;
+    padding-top: 1150px;
+    padding-left: 20px;
+    padding-right: 60px;
+}
+
+@media screen and (max-width: 1600px){
+    .content2{
+        width: 47%;
+    }
+}
+
+@media screen and (max-width: 950px){
+    .content2{
+        width: 100%;
+        float: none;
+    }
+
+    .menu{
+        border: solid rgb(28, 22, 29) 1px;
+        border-radius: 20%;
+        background-color: rgb(28, 22, 29);
+        position: absolute;
+        left: 5%;
+        top: 0;
+        display: block;
+        padding: 0px 10px;
+        margin: 10px;
+    }
+
+    .content1{
+        width: 90%;
+        margin-top: 90px;
+    }
+
+    .header{
+        display: none;
+    }
+
+    .when{
+        display: none;
+    }
+
+    .bot{
+        display: none;
+    }
+}
+

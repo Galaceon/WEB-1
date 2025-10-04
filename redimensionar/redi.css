@@ -1,0 +1,54 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    border: red solid 4px;
+    margin: 100px;
+}
+
+div{
+    float: left;
+    display: block;
+    min-height: 30em;
+}
+
+h1{
+    font-size: 40px;
+}
+
+h3{
+    font-size: 23px;
+}
+
+.principal{
+    background-color: lightblue;
+    border: solid gray 3px;
+    width: 60%;
+}
+
+.secundario{
+    background-color: lightgreen;
+    border: solid black 3px;
+    width: 40%;
+}
+
+@media screen and (max-width: 1000px){
+    h1{
+        font-size: 30px;
+    }
+
+    h3{
+        font-size: 19px;
+    }
+}
+
+@media screen and (max-width: 800px){
+    div{
+        float: none;
+    }
+
+    .principal,.secundario{
+        width: 100%;
+    }
+}
